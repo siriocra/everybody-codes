@@ -24,10 +24,10 @@ fn read_file(filename: String) -> String {
 }
 
 fn solve(prefix: &str) {
-    let name = "q01_p1";
+    let name = "q01_p3";
     let input_file = format!("{}_{}.txt", prefix, name);
     let input = read_file(input_file.to_string());
-    println!("{}", story3::quest1::part1(input));
+    println!("{}", story3::quest1::part3(input));
 }
 
 fn main() {
